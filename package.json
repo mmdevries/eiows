@@ -64,7 +64,7 @@
   "homepage": "https://github.com/mmdevries/eiows",
   "gypfile": true,
   "dependencies": {
-    "node-gyp": "^12.1.0"
+    "node-gyp": "^13.2.0"
   },
   "devDependencies": {
     "@types/node": "^22.20.1",
